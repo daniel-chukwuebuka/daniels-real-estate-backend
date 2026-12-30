@@ -1,0 +1,8 @@
+[
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_other_user_cannot_see_my_property",
+  "tests/test_api.py::test_property_crud_and_dashboard",
+  "tests/test_api.py::test_protected_endpoint_requires_token",
+  "tests/test_api.py::test_register_login_and_me",
+  "tests/test_api.py::test_tenant_payment_and_receipt"
+]
